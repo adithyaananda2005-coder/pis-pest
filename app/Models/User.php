@@ -23,12 +23,13 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
-    
+
     public function isManager(): bool
     {
         if ($this->role === 'manager') {
             return true;
         }
+
         return false;
     }
 
@@ -37,6 +38,7 @@ class User extends Authenticatable
         if ($this->role === 'karyawan') {
             return true;
         }
+
         return false;
     }
 
